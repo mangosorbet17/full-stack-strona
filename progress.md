@@ -27,3 +27,9 @@ Reguły inspektora stylistycznego zwróciły uwagi o palecie, tekstowej formie o
 W ocenie własnej wariant spełnia brief, zasady wizualne i kryteria kompozycji. W hero jest jedna fotografia. Po najechaniu wokół pełnego kadru odsłania się jasne passe-partout, a podpis zachowuje położenie. Przy 759 × 844 px podpis i odnośnik mieszczą się na ekranie. Dolna krawędź odnośnika znajduje się teraz na wysokości 814 px od góry, wcześniej na 922 px. [Porównanie pięciu formatów](docs/hero-runda-1/porownanie.jpg) · [Zdjęcie po najechaniu](docs/hero-runda-1/najechanie.webp)
 
 Kompilacja produkcyjna i testy w Brave przeszły. Na czterech ekranach z emulacją myszy sprawdzono zmianę skali do 94% i powrót do 100%. W emulacji telefonu i przy ustawieniu ograniczonego ruchu zdjęcie utrzymało początkową skalę. W pięciu widokach odnośnik był widoczny, Tab i Enter przeniosły fokus do galerii, font i fotografia załadowały się pod podścieżką, a treść mieściła się w szerokości ekranu. Wariant czeka na odbiór autora.
+
+## „Radość fotografowania” — 8 grudnia 2026
+
+Sekcja po galerii ma cztery pełne kadry i po jednym akapicie na fotografię. Jasna rozkładówka, zróżnicowana wysokość pionów i grafitowy finał odróżniają ją od przeglądu prac. Skład Newsreaderem zachowuje ciągłość typografii. Na telefonie tekst pozostaje bezpośrednio pod właściwym kadrem. Wykorzystano dwa zatwierdzone cytaty. Pozostałe fragmenty są roboczymi odczytaniami zdjęć i tytułów. [Komputer](docs/radosc-fotografowania/komputer.jpg) · [Tablet](docs/radosc-fotografowania/tablet.jpg) · [Telefon](docs/radosc-fotografowania/telefon.jpg)
+
+Kompilacja, kontrola źródeł sekcji i sprawdzenie struktury czterech opowieści przeszły. Brave przy 1440 × 900, 768 × 1024 i 390 × 844 pokazał wszystkie zdjęcia bez poziomego przepełnienia i błędów konsoli. Inspektor całej strony zgłosił brak ruchu przy samym przewijaniu oraz uwagi o jasnym tle, liczbie rozmiarów tekstu, odnośniku w hero i braku wideo.

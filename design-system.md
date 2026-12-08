@@ -8,7 +8,7 @@
 |---|---|---|
 | Otwarcie | Tytuł „Granica lasu”, nazwisko autora, jedno zdanie wprowadzenia, zdjęcie „Gdzieś na skraju” z podpisem i odnośnik „Zobacz fotografie”. | Wdrożone. |
 | Fotografie | Jedna galeria z dwiema grupami jedna pod drugą. Zestawienia pozwalają oglądać prace obok siebie, a wybrany kadr można otworzyć z tytułem i opisem. | Układ grup i zakres nawigacji zatwierdzone. Wdrożone są nagłówek i pierwsza para zdjęć. |
-| Opowieść o procesie | Autor wraca do konkretnych zdjęć. Opowiada o przyjemności z fotografowania, od pomysłu i planowania przez kadrowanie po wybór ujęcia i nadanie mu tytułu. | Miejsce pod koniec strony i dwa fragmenty tekstu zatwierdzone. „Radość fotografowania” to proponowany nagłówek. |
+| Opowieść o procesie | „Radość fotografowania” prowadzi od leśnej ścieżki przez skraj lasu i szpaler drzew do detalu. Każdy z czterech pełnych kadrów ma jedną opowieść. | Wdrożone z dwoma zatwierdzonymi cytatami i roboczą redakcją pozostałego tekstu. |
 | Stopka | Podpis autora i odnośnik prowadzący z powrotem do fotografii. | Propozycja. |
 
 ## Otwarcie i oprawa wizualna
@@ -60,10 +60,14 @@ Autor zatwierdził nazwy i skład obu grup. Na szerokim ekranie powiązane prace
 
 > Tego dnia świeciło słońce i panował siarczysty mróz. Palce zdrętwiały mi z zimna i coraz trudniej było robić zdjęcia. Wciąż miałem ochotę fotografować.
 
+### Układ sekcji „Radość fotografowania”
+
+Jasna powierzchnia w kolorze passe-partout otwiera sekcję po grafitowej galerii. Na szerokim ekranie poziome „Tam, gdzie koniec” ma tekst obok, przy dolnej krawędzi kadru. „Gdzieś na skraju” i „Droga drzew” mają różne szerokości i zaczynają się na różnych wysokościach. „Czarne jezioro” zamyka sekwencję dużym, wyśrodkowanym kadrem na grafitowym tle. Na telefonie wszystkie cztery fotografie pojawiają się w kolejności czytania, z tekstem bezpośrednio pod nimi. Kadry zachowują proporcje, a tekst jest złożony krojem Newsreader. [Treść sekcji](src/PhotoStories.jsx) · [Układ sekcji](src/photo-stories.css)
+
 ## Do ustalenia przy dalszych pracach
 
 - Po pierwszym podglądzie galerii autor zdecyduje, czy chce udostępniać bezpośrednie linki do pojedynczych fotografii.
-- Do przygotowania pozostają końcowe tytuły i opisy prac oraz pełna treść i kompozycja sekcji o procesie.
+- Do ustalenia pozostają końcowe tytuły i opisy prac oraz redakcja notatek redakcyjnych w sekcji o procesie.
 - Do obejrzenia w kolejnym podglądzie pozostają układ sześciu zdjęć grupy „Drzewa i detale” na różnych ekranach oraz rozmieszczenie tekstu i przycisków przy otwartej fotografii.
 
 Strona korzysta z React, Tailwind CSS i Vite. Docelowym miejscem publikacji jest GitHub Pages. Przy kolejnych sekcjach trzeba zachować pełne kadry, czytelny fokus i obsługę klawiatury, a ładowanie zdjęć i fontu sprawdzić również pod docelową ścieżką projektu. [Instrukcje projektu](AGENTS.md)

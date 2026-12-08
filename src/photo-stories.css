@@ -1,0 +1,115 @@
+.photo-stories {
+  --paper: #f2f1eb;
+  --ink: #222320;
+  --note-ink: #50514a;
+  --spread-gap: clamp(24px, 4vw, 64px);
+}
+
+.photo-stories-paper {
+  background: var(--paper);
+  color: var(--ink);
+  padding-block: clamp(56px, 8vw, 112px) clamp(72px, 12vw, 164px);
+}
+
+.photo-stories-inner {
+  width: min(1200px, calc(100% - clamp(40px, 9vw, 144px)));
+  margin-inline: auto;
+}
+
+.photo-stories h2 {
+  max-width: 15ch;
+  margin-bottom: clamp(32px, 5vw, 72px);
+  font-size: clamp(41px, 7.7vw, 112px);
+  line-height: .96;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.photo-story {
+  display: grid;
+  align-content: start;
+  gap: clamp(16px, 2.2vw, 32px);
+  min-width: 0;
+  margin: 0;
+}
+
+.photo-story img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.photo-story-note {
+  max-width: 36ch;
+  margin: 0;
+  color: var(--note-ink);
+  font-size: clamp(18px, 1.65vw, 23px);
+  line-height: 1.42;
+}
+
+.photo-story-note h3 {
+  margin-bottom: .35em;
+  color: var(--ink);
+  font-size: clamp(27px, 2.8vw, 42px);
+  line-height: 1;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.photo-story-note q {
+  quotes: "„" "”" "«" "»";
+}
+
+.photo-story-spread {
+  display: grid;
+  gap: clamp(60px, 8vw, 112px);
+  margin-top: clamp(60px, 11vw, 148px);
+}
+
+.photo-stories-ending {
+  --ink: #f2f1eb;
+  --note-ink: var(--secondary);
+  padding-block: clamp(56px, 9vw, 122px) clamp(64px, 11vw, 152px);
+}
+
+.photo-story-ending {
+  width: min(100%, 690px);
+  margin-inline: auto;
+}
+
+.photo-story-ending .photo-story-note {
+  justify-self: end;
+}
+
+@media (min-width: 760px) {
+  .photo-story-opening {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+    align-items: end;
+    column-gap: var(--spread-gap);
+  }
+
+  .photo-story-spread {
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    align-items: start;
+    column-gap: clamp(36px, 9vw, 144px);
+  }
+
+  .photo-story-spread .photo-story:first-child .photo-story-note {
+    justify-self: end;
+    padding-inline-start: clamp(0px, 3vw, 48px);
+  }
+
+  .photo-story-spread .photo-story:last-child {
+    margin-top: clamp(86px, 14vw, 208px);
+  }
+}
+
+@media (max-width: 759px) {
+  .photo-story-spread .photo-story:first-child {
+    margin-inline-end: 14px;
+  }
+
+  .photo-story-spread .photo-story:last-child {
+    margin-inline-start: 14px;
+  }
+}

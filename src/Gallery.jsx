@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { photoGroups } from './galleryPhotos';
 import { GalleryRail } from './GalleryRail';
+import { PhotoImage } from './PhotoImage';
 import { usePhotoHover } from './usePhotoHover';
 import './gallery.css';
 
@@ -8,13 +9,6 @@ const sequence = photoGroups.flatMap((group, groupIndex) =>
   group.rows.flat().map((photo) => ({ photo, groupIndex })),
 );
 const slideInterval = 5000;
-
-function PhotoImage({ photo, sizes, loading }) {
-  return (
-    <img src={photo.src} srcSet={photo.srcSet} sizes={sizes} width={photo.width} draggable={false}
-      height={photo.height} alt={photo.alt} loading={loading} decoding="async" />
-  );
-}
 
 function PhotoStudy({ photo, captionId, panelRef, onClick, children }) {
   return (
